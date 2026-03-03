@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="dom_model_action" model="ir.actions.act_window">
+        <field name="name">Domingo Addon Test action 1</field>
+        <field name="res_model">model.one</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>
