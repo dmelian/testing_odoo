@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<odoo>
+<odoo><data>
 
     <record id="dom_model_one_view_tree" model="ir.ui.view">
         <field name="name">model.one.tree</field>
         <field name="model">model.one</field>
         <field name="arch" type="xml">
             <tree string="Channel">
-                <field name="name"/>
+                <field name="string1"/>
+                <field name="real1"/>
+                <field name="string2"/>
+                <field name="integer1"/>
+                <field name="texto1"/>
             </tree>
         </field>
     </record>
@@ -30,7 +34,7 @@
 
                     <notebook>
                         <page string="Texto uno">
-                            <field name="text1"/>
+                            <field name="texto1"/>
                         </page>
                     </notebook>
 
@@ -45,4 +49,5 @@
         <field name="res_model">model.one</field>
         <field name="view_mode">tree,form</field>
     </record>
-</odoo>
+
+</data></odoo>
