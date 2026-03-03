@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="domaddon_root_menu" name="Domingo Addon">
+        <menuitem id="domaddon_level1_menu" name="Domingo Addon 1L">
+            <menuitem id="domaddon_action_menu" action="dom_model_action"/>
+        </menuitem>
+    </menuitem>
+</odoo>

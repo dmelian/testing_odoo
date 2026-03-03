@@ -22,8 +22,9 @@ You must use ReStructuredText, that is something similar to markdown, to specify
     'data':[
         'security/ir.model.access.csv',
         'views/domaddon_views.xml',
+        'views/domaddon_menus.xml',
     ],
     'installable': True,
-    'application': False,
+    'application': True,
     'auto_install': False,
 }
