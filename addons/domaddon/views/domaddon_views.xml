@@ -5,7 +5,7 @@
         <field name="name">model.one.tree</field>
         <field name="model">model.one</field>
         <field name="arch" type="xml">
-            <tree string="Channel">
+            <tree string="Model one">
                 <field name="string1"/>
                 <field name="real1"/>
                 <field name="string2"/>
@@ -40,6 +40,18 @@
 
                 </sheet>
             </form>
+        </field>
+    </record>
+
+
+    <record id="dom_model_one_view_search" model="ir.ui.view">
+        <field name="name">model.one.search</field>
+        <field name="model">model.one</field>
+        <field name="arch" type="xml">
+            <search string="Model one">
+                <field name="string1"/>
+                <field name="string2"/>
+            </search>
         </field>
     </record>
 
